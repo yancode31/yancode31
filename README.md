@@ -1,16 +1,37 @@
-## Hi there 👋
+# ¡Hola! 👋 Soy Yandira Morales
 
-<!--
-**yancode31/yancode31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de Informática, mención Ingeniería de Sistemas, en la Universidad Mayor de San Andrés (UMSA), Bolivia.
 
-Here are some ideas to get you started:
+## 👩‍💻 Sobre mí
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Actualmente estoy fortaleciendo mis conocimientos.
+- 💻 Me interesa crear aplicaciones que resuelvan problemas reales.
+- 🎯 Mi objetivo es prepararme para pasantías y oportunidades profesionales en tecnología.
+- 📚 Aprendo a través de cursos, proyectos académicos y práctica constante.
+
+## 🛠️ Tecnologías en aprendizaje
+
+--
+
+## 📂 Mis proyectos
+
+Estoy organizando y documentando mis proyectos académicos y personales.
+
+[Explorar mis repositorios](https://github.com/yancode31?tab=repositories&utm_source.com)
+
+## 🏅 Formación complementaria
+
+**Internet Society**
+- Construyendo Redes Inalámbricas Comunitarias.
+- Evaluación de la Preparación de Redes Comunitarias.
+
+**Microsoft Learn**
+- Introducción a Git.
+- Introducción a GitHub.
+
+## 📫 Contacto
+
+- [Mi GitHub](https://github.com/yancode31)
+- Gmail: yandiracode@gmail.com
+
+---
